@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Beautiful Yamini (Baccha)</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Background hearts -->
+    <div id="bgHearts"></div>
+    
+    <div class="container">
+        <h1>For My Beautiful <span class="name-highlight">Yamini (Baccha)</span></h1>
+        
+        <div class="heart-icon">
+            <i class="fas fa-heart"></i>
+        </div>
+        
+        <!-- Romantic photo placeholder -->
+        <div class="photo-frame">
+            <div class="photo-placeholder">
+                <i class="fas fa-heart"></i>
+            </div>
+        </div>
+        
+        <p class="message">
+            My dearest <span class="name-highlight">Yamini (Baccha)</span>, from the moment we met, you've filled my life with joy and happiness. 
+            Every day with you feels like a beautiful dream I never want to wake up from.
+        </p>
+        
+        <div class="personal-message">
+            <p class="message" style="font-weight: bold; font-size: clamp(1.3rem, 3.5vw, 1.8rem);">
+                <span class="name-highlight">Yamini (Baccha)</span>, will you be my Valentine and make me the happiest person in the world?
+            </p>
+        </div>
+        
+        <p class="message">
+            I promise to cherish every moment with you, to laugh with you, to support you, 
+            and to love you more with each passing day.
+        </p>
+        
+        <div class="buttons-container">
+            <button class="btn yes-btn" id="yesBtn">
+                <i class="fas fa-heart"></i> YES, Yamini! <i class="fas fa-heart"></i>
+            </button>
+            <button class="btn no-btn" id="noBtn">
+                <i class="fas fa-times"></i> No
+            </button>
+        </div>
+        
+        <div class="love-note">
+            <p>No matter what you choose, I'll always love you, <span class="name-highlight">Yamini (Baccha)</span>.</p>
+            <p style="margin-top: 10px; font-size: 0.9rem;">But I really hope you'll say YES! 😊</p>
+        </div>
+        
+        <p class="footer-note">
+            * Made with <i class="fas fa-heart" style="color: #ff4d8d;"></i> especially for you, <span class="name-highlight">Yamini (Baccha)</span>
+        </p>
+    </div>
+    
+    <!-- Celebration overlay -->
+    <div class="celebration" id="celebration">
+        <div class="celebration-text" id="celebrationText">
+            You've Made Me The Happiest, Yamini (Baccha)! <i class="fas fa-heart"></i>
+        </div>
+    </div>
+    
+    <!-- Audio elements for sounds -->
+    <audio id="celebrationAudio" preload="auto">
+        <source src="https://assets.mixkit.co/sfx/preview/mixkit-happy-crowd-laugh-464.mp3" type="audio/mpeg">
+    </audio>
+    
+    <audio id="sadAudio" preload="auto">
+        <source src="https://assets.mixkit.co/sfx/preview/mixkit-sad-game-over-trombone-471.mp3" type="audio/mpeg">
+    </audio>
+    
+    <script src="script.js"></script>
+</body>
+</html>
